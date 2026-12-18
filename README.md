@@ -1,53 +1,83 @@
-# Olá, eu sou o Dylan Clark Lopes! 👋
+# Olá, eu sou Dylan Clark Lopes! 👋
 
-> **Desenvolvedor Full Stack** focado em **Jogos Digitais** e **Inteligência Artificial**.
+🎓 Graduado em **Análise e Desenvolvimento de Sistemas** | 💻 Em jornada para me tornar **Desenvolvedor Full Stack**.
 
----
+Estou retomando minha jornada na programação após uma pausa de 7 anos. Neste momento, estou reconstruindo minha base técnica, estudando lógica de programação e desenvolvendo projetos práticos para evoluir como desenvolvedor.
 
-### 🚀 Sobre Mim & Objetivos
-
-* 👨‍💻 **Nome:** Dylan Clark Lopes
-* 🎯 **Objetivo:** Me tornar um **Desenvolvedor Full Stack** focado no desenvolvimento de **Jogos Digitais** e **Inteligência Artificial**.
-* 🔄 **Minha Jornada:** De volta à programação após uma pausa de **7 anos**! Reconstruindo minha base técnica com foco, disciplina e projetos práticos.
-* 🎓 **Formação:** Graduado em Análise e Desenvolvimento de Sistemas.
-* 🎮 **Foco Atual:** Aprender os fundamentos web para em breve integrá-los à criação de jogos e projetos de IA.
+Meu objetivo é construir aplicações completas e, futuramente, explorar também o desenvolvimento de Jogos Digitais e projetos envolvendo Inteligência Artificial.
 
 ---
 
-### 🛠️ Tecnologias & Ferramentas em Estudo
+### 🚀 Sobre mim
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+- 🎓 **Formação:** Análise e Desenvolvimento de Sistemas.
+- 🎯 **Objetivo profissional:** Atuar como Desenvolvedor Full Stack.
+- 📚 **Estudando atualmente:** Lógica de programação e JavaScript.
+- 🛠️ **Próximos passos:** HTML, CSS, Git, React, Node.js e bancos de dados.
+- 🎮 **Interesses:** Desenvolvimento de Jogos Digitais e Inteligência Artificial.
+- 🌱 **Minha jornada:** Evoluindo por meio de estudos, exercícios e projetos práticos.
+
+Acredito que aprender programação vai além de conhecer linguagens: envolve desenvolver raciocínio lógico, resolver problemas e transformar ideias em soluções.
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 🛠️ Tecnologias e ferramentas
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=dylanclarkl&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" alt="Estatísticas do GitHub de dylanclarkl" />
-</p>
+**Estudando atualmente:**
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dylanclarkl&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" alt="Linguagens mais usadas" />
-</p>
+![JavaScript](https://img.shields.io/badge/JavaScript-Em%20aprendizado-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-<p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=dylanclarkl&theme=tokyonight" alt="Sequência de Commits" />
-</p>
+**Próximas tecnologias da minha jornada:**
+
+![HTML5](https://img.shields.io/badge/HTML5-Pr%C3%B3ximo%20passo-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-Pr%C3%B3ximo%20passo-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Em%20breve-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Em%20uso-181717?style=for-the-badge&logo=github&logoColor=white)
+
+*As tecnologias serão adicionadas e atualizadas conforme minha evolução nos estudos e projetos.*
+
+---
+
+### 📚 Minha jornada de aprendizado
+
+- [ ] Lógica de programação
+- [ ] Fundamentos de JavaScript
+- [ ] Condicionais, repetições e funções
+- [ ] Arrays e objetos
+- [ ] HTML5 e CSS3
+- [ ] Manipulação do DOM
+- [ ] Git e GitHub
+- [ ] React
+- [ ] Node.js e APIs
+- [ ] Banco de dados e SQL
+- [ ] Desenvolvimento de projetos Full Stack
+
+---
+
+### 💻 Projetos
+
+Estou começando a construir meu portfólio por meio de exercícios e projetos práticos.
+
+Cada projeto representa uma etapa do meu aprendizado e uma oportunidade de aplicar os conhecimentos adquiridos.
+
+Em breve, esta seção contará com meus principais projetos e suas respectivas documentações.
+
+---
+
+### 📊 Estatísticas do GitHub
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=dylanclarkl&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br)
+
+![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=dylanclarkl&layout=compact&theme=tokyonight&custom_title=Tecnologias)
 
 ---
 
 ### 📫 Vamos nos conectar?
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/dylan-clark-lopes-48b377184/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/dylanclarkl" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dylan-clark-lopes-48b377184/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dylanclarkl)
+
+---
+
+⭐ Obrigado por visitar meu perfil! Estou construindo minha jornada na programação, um aprendizado e um projeto de cada vez.
